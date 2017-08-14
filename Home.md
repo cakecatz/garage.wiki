@@ -1,1 +1,1 @@
-ナメクジ捜査網のWikiです。
+So sorry, I created this wiki page by mistake. please delete this wiki page, thank you.
