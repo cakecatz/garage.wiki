@@ -1,1 +1,1 @@
-Welcome to the garage wiki!
+ナメクジ捜査網のWikiです。
